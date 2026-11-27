@@ -1,0 +1,19 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:background="#F7F1E9" android:layout_width="match_parent" android:layout_height="match_parent"><LinearLayout android:orientation="vertical" android:padding="20dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+<TextView android:id="@+id/detailEmoji" android:text="☕" android:textSize="100sp" android:gravity="center" android:background="@drawable/cream_bg" android:layout_width="match_parent" android:layout_height="210dp"/>
+<TextView android:id="@+id/detailName" android:text="Cappuccino" android:textColor="#3D2B1F" android:textSize="27sp" android:textStyle="bold" android:layout_marginTop="18dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:id="@+id/detailDescription" android:text="A smooth and rich coffee." android:textColor="#78685B" android:textSize="15sp" android:layout_marginTop="8dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<TextView android:text="Choose your size" android:textColor="#3D2B1F" android:textStyle="bold" android:textSize="18sp" android:layout_marginTop="24dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<RadioGroup android:id="@+id/sizeGroup" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+<RadioButton android:id="@+id/smallSize" android:text="Small" android:checked="true" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<RadioButton android:id="@+id/mediumSize" android:text="Medium" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<RadioButton android:id="@+id/largeSize" android:text="Large" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+</RadioGroup>
+<TextView android:text="Quantity" android:textColor="#3D2B1F" android:textStyle="bold" android:textSize="18sp" android:layout_marginTop="18dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+<Button android:id="@+id/minusButton" android:text="−" android:backgroundTint="#D7BFA4" android:textColor="#3D2B1F" android:layout_width="52dp" android:layout_height="48dp"/>
+<TextView android:id="@+id/quantityText" android:text="1" android:textSize="20sp" android:textColor="#3D2B1F" android:gravity="center" android:layout_width="55dp" android:layout_height="wrap_content"/>
+<Button android:id="@+id/plusButton" android:text="+" android:backgroundTint="#D7BFA4" android:textColor="#3D2B1F" android:layout_width="52dp" android:layout_height="48dp"/>
+</LinearLayout>
+<TextView android:id="@+id/detailPrice" android:text="Rs. 450" android:textSize="22sp" android:textStyle="bold" android:textColor="#6F4E37" android:layout_marginTop="18dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<Button android:id="@+id/addToCartButton" android:text="Add to Cart" android:backgroundTint="#6F4E37" android:textColor="#FFFFFF" android:layout_marginTop="12dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout></ScrollView>

@@ -1,0 +1,22 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:background="#F7F1E9" android:layout_width="match_parent" android:layout_height="match_parent">
+<LinearLayout android:orientation="vertical" android:padding="20dp" android:background="#4B3022" android:layout_width="match_parent" android:layout_height="wrap_content">
+<TextView android:text="GOOD MORNING ☀" android:textColor="#D9C3A5" android:textSize="12sp" android:letterSpacing="0.1" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<LinearLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+<TextView android:text="Find your coffee" android:textColor="#FFFFFF" android:textSize="26sp" android:textStyle="bold" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"/>
+<TextView android:id="@+id/cartTop" android:text="🛒 0" android:textColor="#FFFFFF" android:textSize="18sp" android:padding="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+</LinearLayout>
+<EditText android:id="@+id/searchInput" android:hint="Search coffee..." android:singleLine="true" android:padding="13dp" android:layout_marginTop="14dp" android:background="@drawable/cream_bg" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>
+<ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+<LinearLayout android:orientation="vertical" android:padding="16dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+<TextView android:text="Special offer" android:textSize="20sp" android:textStyle="bold" android:textColor="#3D2B1F" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<LinearLayout android:orientation="vertical" android:padding="18dp" android:layout_marginTop="10dp" android:background="#D7BFA4" android:layout_width="match_parent" android:layout_height="wrap_content">
+<TextView android:text="AUTUMN COFFEE COLLECTION" android:textColor="#4B3022" android:textSize="12sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:text="Get 20% OFF your first order" android:textColor="#3D2B1F" android:textSize="21sp" android:textStyle="bold" android:layout_marginTop="6dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+</LinearLayout>
+<TextView android:text="Categories" android:textSize="20sp" android:textStyle="bold" android:textColor="#3D2B1F" android:layout_marginTop="20dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none"><LinearLayout android:id="@+id/categoryContainer" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"/></HorizontalScrollView>
+<TextView android:text="Popular coffee" android:textSize="20sp" android:textStyle="bold" android:textColor="#3D2B1F" android:layout_marginTop="18dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<androidx.recyclerview.widget.RecyclerView android:id="@+id/productList" android:nestedScrollingEnabled="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"/>
+</LinearLayout></ScrollView>
+</LinearLayout>

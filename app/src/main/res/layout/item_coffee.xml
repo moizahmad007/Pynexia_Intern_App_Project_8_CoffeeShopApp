@@ -1,0 +1,9 @@
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" app:cardCornerRadius="16dp" app:cardElevation="3dp" android:layout_margin="6dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+<LinearLayout android:orientation="vertical" android:padding="12dp" android:background="#FFFFFF" android:layout_width="match_parent" android:layout_height="wrap_content">
+<TextView android:id="@+id/coffeeEmoji" android:text="☕" android:textSize="52sp" android:gravity="center" android:background="@drawable/cream_bg" android:layout_width="match_parent" android:layout_height="110dp"/>
+<TextView android:id="@+id/coffeeName" android:text="Cappuccino" android:textColor="#3D2B1F" android:textStyle="bold" android:textSize="16sp" android:layout_marginTop="8dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<TextView android:id="@+id/coffeeDescription" android:text="Rich espresso and milk" android:textColor="#8A7768" android:textSize="12sp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<LinearLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+<TextView android:id="@+id/coffeePrice" android:text="Rs. 450" android:textColor="#6F4E37" android:textStyle="bold" android:textSize="16sp" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"/>
+<Button android:id="@+id/viewButton" android:text="VIEW" android:textSize="11sp" android:minHeight="38dp" android:backgroundTint="#6F4E37" android:textColor="#FFFFFF" android:layout_width="wrap_content" android:layout_height="38dp"/>
+</LinearLayout></LinearLayout></androidx.cardview.widget.CardView>
